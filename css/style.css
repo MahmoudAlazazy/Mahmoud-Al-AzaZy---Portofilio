@@ -214,6 +214,7 @@ html[lang="ar"] .bcard .nm { font-family: "Lalezar"; text-transform: none; }
 .copy { font: 700 .75em var(--type); background: none; border: 1.5px solid var(--ink); color: var(--ink); padding: 0 .55em; cursor: pointer; }
 .copy:hover { background: var(--ink); color: #fff; }
 .mug { width: min(60%, 220px); aspect-ratio: 1; margin-inline: auto; position: relative; }
+.mug img { width: 100%; height: 100%; object-fit: cover; border-radius: 1em; display: block; box-shadow: 0 .7em 1.2em rgba(0,0,0,.35); }
 .mug i { position: absolute; border-radius: 50%; display: block; }
 .mug .a { inset: 8% 14% 8% 0; background: #fff; box-shadow: 0 .7em 1.2em rgba(0,0,0,.35); }
 .mug .b { inset: 18% 24% 18% 10%; background: radial-gradient(circle at 40% 35%, #6b3f22, #3b210f); }
